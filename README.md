@@ -59,7 +59,7 @@ Project| Repository
 
 📚 Library & Document Projects
 
-- "📖 Library Management System" (https://github.com/aasthajain211/Library-Management-System-)
+- "📖 Library Management System" (https://github.com/aasthajain211/BookNest))
 - "🤖 Library Chatbot" (https://github.com/aasthajain211/Library-chatbot)
 - "🎓 Library Chatbot for DHSGSU" (https://github.com/aasthajain211/Library-chatbot-for-dhsgsu)
 - "📄 DocPulse" (https://github.com/aasthajain211/Docpulse-Personalizeyourdocuments-)
