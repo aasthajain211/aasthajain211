@@ -1,16 +1,16 @@
 Hi, I'm Aastha Jain! 👋
 
-BCA Student | Aspiring Data Analyst | Software Development Enthusiast
+BCA Student | Data Analytics Enthusiast | Software Developer
 
-Welcome to my GitHub profile! I'm a curious learner who enjoys exploring technology, working with data, solving problems, and building meaningful projects.
+Welcome to my GitHub! I'm passionate about exploring technology, understanding data, solving real-world problems, and building meaningful applications.
 
-🌱 About Me
+👩‍💻 About Me
 
-- 🎓 Pursuing Bachelor of Computer Applications (BCA).
+- 🎓 BCA Student.
 - 📊 Interested in Data Analytics and Data Visualization.
-- 💻 Exploring Software Development and Programming.
-- 🚀 Building practical projects to turn ideas into reality.
-- 📚 Creator of BookNest — Every Book Finds Its Home.
+- 💻 Exploring Software and Application Development.
+- 🐍 Working with Python and R.
+- 🌱 Continuously learning, experimenting, and building projects.
 
 🛠️ Skills & Technologies
 
@@ -23,46 +23,61 @@ Programming & Development
 Data Analytics
 
 - SQL
-- Microsoft Excel
+- Excel
 - Power BI
 - Pandas
 
-Database & Tools
+Tools & Database
 
-- SQLite
 - Git & GitHub
+- SQLite
 
-🚀 Featured Project
+🚀 My Projects
 
-📚 BookNest
+📊 Data Analytics
 
-A Smart Bookshop & Library Management System.
+- "India Population Analysis" (https://github.com/aasthajain211/India-population-analysis)
+- "AI Job Risk Analysis 2030" (https://github.com/aasthajain211/AI-Job-Risk-Analysis-2030)
+- "Customer Churn Analysis" (https://github.com/aasthajain211/Customer-Churn-Analysis)
 
-Built using Python, Streamlit, SQLite and Pandas.
+🚚 Internship & Logistics Analytics
 
-- Book and inventory management
-- Customer management
-- Book rentals and sales
-- Billing and invoice generation
-- Admin and staff management
+- "Logistics Data Analyst – Week 1" (https://github.com/aasthajain211/yuva-intern-logistics-data-analyst-week1)
+- "Logistics Data Analyst – Week 2" (https://github.com/aasthajain211/yuva-intern-logistics-data-analyst-week2)
+- "Logistics Analytics – Week 3" (https://github.com/aasthajain211/yuva-intern-logistics-analysis-week3)
+- "Logistics Analytics – Task 4" (https://github.com/aasthajain211/yuva-intern-logistics-analytics-task4)
+- "CodeAlpha Data Analytics Internship" (https://github.com/aasthajain211/CodeAlpha_Data_Analytics_Internship)
 
-🔗 "Explore BookNest" (https://github.com/aasthajain211/BookNest)
+💻 Applications & Software Projects
+
+- "BookNest" (https://github.com/aasthajain211/BookNest)
+- "Attendance Portal" (https://github.com/aasthajain211/Attendance-Portal)
+- "Sehatsetu" (https://github.com/aasthajain211/Sehatsetu)
+- "Companio" (https://github.com/aasthajain211/Companio-)
+- "Wishwell" (https://github.com/aasthajain211/Wishwell)
+- "Awara-Basera" (https://github.com/aasthajain211/Awara-Basera)
+- "University Emergency Safety App" (https://github.com/aasthajain211/University-Emergency-Safety-App)
+
+📚 Library & Document Management
+
+- "Library Management System" (https://github.com/aasthajain211/Library-Management-System-)
+- "Library Chatbot" (https://github.com/aasthajain211/Library-chatbot)
+- "Library Chatbot for DHSGSU" (https://github.com/aasthajain211/Library-chatbot-for-dhsgsu)
+- "DocPulse – Personalize Your Documents" (https://github.com/aasthajain211/Docpulse-Personalizeyourdocuments-)
 
 🎯 My Goals
 
-- Strengthen my skills in Data Analytics.
-- Build useful and impactful software projects.
-- Explore new technologies and keep learning.
-- Grow as a developer and problem solver.
+- Build impactful real-world projects.
+- Strengthen my analytical and technical skills.
+- Explore new technologies.
+- Keep learning and growing as a professional.
 
 🤝 Let's Connect
 
-I'm always open to learning, collaboration, and meaningful conversations.
-
-- GitHub: "@aasthajain211" (https://github.com/aasthajain211)
+- GitHub: "aasthajain211" (https://github.com/aasthajain211)
 
 ---
 
-“Learning never stops, and every project is another step forward.”
+“Every project begins with curiosity and grows with consistency.”
 
-Created with curiosity by Aastha Jain ❤️
+Created by Aastha Jain ❤️
