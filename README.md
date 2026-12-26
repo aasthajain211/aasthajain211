@@ -1,16 +1,68 @@
-## Hi there 👋
+Hi, I'm Aastha Jain! 👋
 
-<!--
-**aasthajain211/aasthajain211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA Student | Aspiring Data Analyst | Software Development Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a curious learner who enjoys exploring technology, working with data, solving problems, and building meaningful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 About Me
+
+- 🎓 Pursuing Bachelor of Computer Applications (BCA).
+- 📊 Interested in Data Analytics and Data Visualization.
+- 💻 Exploring Software Development and Programming.
+- 🚀 Building practical projects to turn ideas into reality.
+- 📚 Creator of BookNest — Every Book Finds Its Home.
+
+🛠️ Skills & Technologies
+
+Programming & Development
+
+- Python
+- R
+- Streamlit
+
+Data Analytics
+
+- SQL
+- Microsoft Excel
+- Power BI
+- Pandas
+
+Database & Tools
+
+- SQLite
+- Git & GitHub
+
+🚀 Featured Project
+
+📚 BookNest
+
+A Smart Bookshop & Library Management System.
+
+Built using Python, Streamlit, SQLite and Pandas.
+
+- Book and inventory management
+- Customer management
+- Book rentals and sales
+- Billing and invoice generation
+- Admin and staff management
+
+🔗 "Explore BookNest" (https://github.com/aasthajain211/BookNest)
+
+🎯 My Goals
+
+- Strengthen my skills in Data Analytics.
+- Build useful and impactful software projects.
+- Explore new technologies and keep learning.
+- Grow as a developer and problem solver.
+
+🤝 Let's Connect
+
+I'm always open to learning, collaboration, and meaningful conversations.
+
+- GitHub: "@aasthajain211" (https://github.com/aasthajain211)
+
+---
+
+“Learning never stops, and every project is another step forward.”
+
+Created with curiosity by Aastha Jain ❤️
